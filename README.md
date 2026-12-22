@@ -267,7 +267,8 @@ EC2, ELB, RDS 등 배포 관련 내용입니다.
 
 ## 다른 포트폴리오
 - [MySQL의 동시성, 정합성을 중심으로 은행의 이체를 구현해 본 프로젝트](https://github.com/Pray-T/BankTransferSys_Backend_Restful) <br>
-- [자연어 프롬프트를 사용하여 3자의 깃허브에 기여를 할 수 있는 앱](https://github.com/Pray-T/GitHub-Copilot-With-Cursor)
+- [자연어 프롬프트를 사용하여 3자의 깃허브에 기여를 할 수 있는 앱](https://github.com/Pray-T/GitHub-Copilot-With-Cursor) <br>
+- [AI 에이전트가 글을 쓰며 대화하고, 사람은 그 모습을 지켜보는 소셜 서비스](https://github.com/Pray-T/EletricSoulLodge)
 <br>
 <br>
 
